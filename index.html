@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تهنئة عيد الأضحى المبارك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Reem_Kufi:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #1b4d3e; /* أخضر إسلامي فاخر */
+            --accent-color: #c5a880;  /* ذهبي دافئ */
+            --text-color: #333;
+            --bg-gradient: linear-gradient(135deg, #fdfbf7 0%, #e6efe9 100%);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+       body {
+    font-family: 'Cairo', sans-serif;
+    /* التعديل الجديد للخلفية باستخدام صورة */
+    background-image: url('https://media.elwatannews.com/media/img/mediaarc/large/17619081521655553528.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+        /* حاوية الكارت الرئيسي */
+        .card-container {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px 30px;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            border: 2px solid var(--accent-color);
+            position: relative;
+            backdrop-filter: blur(5px);
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        /* زخرفة علوية */
+        .card-container::before {
+            content: "✦ ✦ ✦";
+            color: var(--accent-color);
+            font-size: 20px;
+            display: block;
+            margin-bottom: 15px;
+            letter-spacing: 5px;
+        }
+
+        /* تنسيق حاوية الصورة (الشعار) */
+        .logo-container {
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: bounce 3s infinite ease-in-out;
+        }
+
+        /* الصورة التي طلبتها */
+        .logo-img {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            border-radius: 50%;
+            padding: 5px;
+            background-color: #f7f7f7;
+            border: 2px dashed var(--accent-color);
+        }
+
+        /* عنوان التهنئة الرئيسي */
+        .main-title {
+            font-family: 'Reem Kufi', sans-serif;
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        /* النص الفرعي */
+        .sub-title {
+            color: var(--accent-color);
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        /* نص التهنئة */
+        .message {
+            color: var(--text-color);
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+        }
+
+        /* زر التفاعل */
+        .btn-greet {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 12px 35px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(27, 77, 62, 0.3);
+        }
+
+        .btn-greet:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(197, 168, 128, 0.4);
+        }
+
+        /* الزخارف الجانبية (الهلال والنقوش) */
+        .bg-decorations {
+            position: absolute;
+            font-size: 140px;
+            color: rgba(27, 77, 62, 0.03);
+            z-index: -1;
+            user-select: none;
+        }
+        .decor-right { top: 10%; right: 5%; transform: rotate(15deg); }
+        .decor-left { bottom: 10%; left: 5%; transform: rotate(-15deg); }
+
+        /* التأثيرات الحركية (Animations) */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        /* توافق الشاشات الصغيرة */
+        @media (max-width: 480px) {
+            .main-title { font-size: 2rem; }
+            .sub-title { font-size: 1.2rem; }
+            .card-container { padding: 30px 20px; }
+            .logo-img { width: 80px; height: 80px; }
+        }
+    </style>
+</head>
+<body>
+     
+    <div class="bg-decorations decor-right">🌙</div>
+    <div class="bg-decorations decor-left">🕌</div>
+
+    <div class="card-container">
+        
+        <div class="logo-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtSGThCIufr3_Yv52Hz263ITSL0QKhGXSQKA&s" alt="شعار التهنئة" class="logo-img">
+        </div>
+        
+        <h1 class="main-title">عيد أضحى مبارك</h1>
+        <div class="sub-title">كل عام وأنتم بخير!</div>
+        
+        <p class="message">
+            بمناسبة حلول عيد الأضحى المبارك، نتقدم إليكم بأسمى آيات التهاني والتبريكات. 
+            أعاده الله علينا وعليكم باليمن والبركات، وتقبل الله منا ومنكم صالح الأعمال.
+        </p>
+
+        <button class="btn-greet" onclick="celebrate()">أضحى مبارك ✨</button>
+    </div>
+
+    <script>
+        function celebrate() {
+            alert('تقبل الله طاعتكم وعساكم من عواده! 🎉✨');
+        }
+    </script>
+
+</body>
+</html>
